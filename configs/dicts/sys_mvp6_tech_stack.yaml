@@ -1,0 +1,53 @@
+dict_type: sys_mvp6_tech_stack
+dict_name: MVP6技术栈
+source_table: mvp6_project_contract
+generated_at: '2026-04-01T16:46:11.933308'
+data:
+- label: Java
+  value: java
+  sort: 1
+  is_default: N
+  list_class: ''
+  status: '0'
+- label: Python
+  value: python
+  sort: 2
+  is_default: N
+  list_class: ''
+  status: '0'
+- label: Vue.js
+  value: vue
+  sort: 3
+  is_default: N
+  list_class: ''
+  status: '0'
+- label: React
+  value: react
+  sort: 4
+  is_default: N
+  list_class: ''
+  status: '0'
+- label: MySQL
+  value: mysql
+  sort: 5
+  is_default: N
+  list_class: ''
+  status: '0'
+- label: Redis
+  value: redis
+  sort: 6
+  is_default: N
+  list_class: ''
+  status: '0'
+- label: Docker
+  value: docker
+  sort: 7
+  is_default: N
+  list_class: ''
+  status: '0'
+- label: K8s
+  value: kubernetes
+  sort: 8
+  is_default: N
+  list_class: ''
+  status: '0'

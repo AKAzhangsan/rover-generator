@@ -1,0 +1,29 @@
+dict_type: sys_mvp6_priority
+dict_name: MVP6优先级
+source_table: mvp6_project_contract
+generated_at: '2026-04-01T16:46:11.931778'
+data:
+- label: 紧急
+  value: urgent
+  sort: 1
+  is_default: N
+  list_class: danger
+  status: '0'
+- label: 高
+  value: high
+  sort: 2
+  is_default: N
+  list_class: warning
+  status: '0'
+- label: 中
+  value: medium
+  sort: 3
+  is_default: N
+  list_class: primary
+  status: '0'
+- label: 低
+  value: low
+  sort: 4
+  is_default: N
+  list_class: info
+  status: '0'

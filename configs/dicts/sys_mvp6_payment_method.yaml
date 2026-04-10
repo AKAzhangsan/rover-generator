@@ -1,0 +1,23 @@
+dict_type: sys_mvp6_payment_method
+dict_name: MVP6付款方式
+source_table: mvp6_project_contract
+generated_at: '2026-04-01T16:46:11.935529'
+data:
+- label: 一次性付款
+  value: lump_sum
+  sort: 1
+  is_default: N
+  list_class: ''
+  status: '0'
+- label: 分期付款
+  value: installment
+  sort: 2
+  is_default: N
+  list_class: ''
+  status: '0'
+- label: 里程碑付款
+  value: milestone
+  sort: 3
+  is_default: N
+  list_class: ''
+  status: '0'

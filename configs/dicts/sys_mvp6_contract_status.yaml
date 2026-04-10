@@ -1,0 +1,41 @@
+dict_type: sys_mvp6_contract_status
+dict_name: MVP6合同状态
+source_table: mvp6_project_contract
+generated_at: '2026-04-01T16:46:11.929331'
+data:
+- label: 草稿
+  value: draft
+  sort: 1
+  is_default: N
+  list_class: info
+  status: '0'
+- label: 待审批
+  value: pending
+  sort: 2
+  is_default: N
+  list_class: warning
+  status: '0'
+- label: 已签订
+  value: signed
+  sort: 3
+  is_default: N
+  list_class: success
+  status: '0'
+- label: 执行中
+  value: executing
+  sort: 4
+  is_default: N
+  list_class: primary
+  status: '0'
+- label: 已完成
+  value: completed
+  sort: 5
+  is_default: N
+  list_class: success
+  status: '0'
+- label: 已终止
+  value: terminated
+  sort: 6
+  is_default: N
+  list_class: danger
+  status: '0'

@@ -1,0 +1,35 @@
+dict_type: sys_mvp6_project_type
+dict_name: MVP6项目类型
+source_table: mvp6_project_contract
+generated_at: '2026-04-01T16:46:11.906272'
+data:
+- label: 软件开发
+  value: software
+  sort: 1
+  is_default: N
+  list_class: primary
+  status: '0'
+- label: 系统集成
+  value: integration
+  sort: 2
+  is_default: N
+  list_class: success
+  status: '0'
+- label: 咨询服务
+  value: consulting
+  sort: 3
+  is_default: N
+  list_class: warning
+  status: '0'
+- label: 运维服务
+  value: operation
+  sort: 4
+  is_default: N
+  list_class: info
+  status: '0'
+- label: 硬件采购
+  value: hardware
+  sort: 5
+  is_default: N
+  list_class: danger
+  status: '0'
